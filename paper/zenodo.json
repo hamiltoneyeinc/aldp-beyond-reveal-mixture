@@ -1,0 +1,38 @@
+{
+  "title": "Beyond Reveal-or-Randomize: Contiguous-Power Extremal Geometry, Non-Uniform Frontiers, and the Sharp Shannon Breakdown of Approximate Local Differential Privacy",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-26",
+  "creators": [
+    {
+      "name": "Hamilton, Christopher J.",
+      "affiliation": "Independent Researcher, Tampa, FL, USA",
+      "orcid": "0009-0007-5367-8615"
+    }
+  ],
+  "description": "6-page manuscript and standalone pure-kernel Lean 4.33.1 formalization characterizing the extremal mechanism geometry of approximate (epsilon, delta)-local differential privacy across finite alphabets k >= 2, privacy ratios R = exp(epsilon) > 1, relaxation parameters delta in [0, 1], and arbitrary priors pi in Delta_k, and proving sharp bounds and separation theorems for non-uniform Bayes MAP accuracy and Shannon mutual information (uniform k = 3..9 remains open). Generalizing Kairouz-Oh-Viswanath (2016) from pure epsilon-LDP to all approximate (R, delta)-LDP channels (R > 1), we prove that every nonzero channel column decomposes conically into true extreme rays of the pairwise privacy sign-chambers with exact additive pairwise defect, never decreasing any positively homogeneous convex column utility. A nonzero vector r is a true extreme ray if and only if its ratio graph G_R(r) on supp(r) is connected, giving exact projective extreme-ray count 2 F(k) - 2^k + k (where F(k) is the k-th Fubini ordered Bell number: F(2..5) = 3, 13, 75, 541 yielding 4, 21, 138, 1055 rays; encoding count Lean-verified and bijection proved in text) and recovering 2^k - 2 non-constant pure staircases at delta = 0. We establish the exact closed-form delta-extension and primal-dual closure for arbitrary-prior Bayes MAP accuracy across all R >= 1 and delta in [0, 1], prove in Lean the per-column inequality that every two-tier-plus-zeros uniform column satisfies H(p) >= (1 - z/(k-1)) H_pure(k, R) for all k >= 2 and R >= 1 (yielding as a channel corollary that >= 3 positive tiers are strictly necessary), and prove that Reveal-or-Randomize fails strictly for Shannon mutual information for every uniform alphabet k >= 10 at R = k(k - 8) and every delta in (0, 1) (gains of 2.44e-6 to 1.50e-4 nats; 1.81e-4 nats peak at k=10, R=14), and for every k >= 3 there exists a non-uniform prior pi in Delta_k at R = 10 beating every pure-plus-reveal mixture for every delta in (0, 1) via an explicit rational 1/1800 ternary witness at pi = (1/25, 8/25, 16/25) (dual-proved gain > 2.7817e-4 nats; lifted to k >= 4 by zero-mass padding, establishing the sharp non-uniform threshold k_nonunif* = 3 alongside KOV's binary k = 2 dominance). All core theorems (18 public theorems, 10 rfl definition locks, 10 headline signature locks) are verified unconditionally in Lean 4.33.1 (2,118 lines, zero sorry, standard axioms only), cross-checked by 80-digit flint.arb interval arithmetic, a blind standalone GNU C99 verifier, and 5 dual Z3 5.4.1 / cvc5 1.1.2 SMT proofs.",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "local differential privacy",
+    "approximate differential privacy",
+    "Shannon mutual information",
+    "extremal mechanisms",
+    "Fubini numbers",
+    "Lean 4",
+    "formal verification"
+  ],
+  "version": "1.0.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/hamiltoneyeinc/aldp-beyond-reveal-mixture/tree/v1.0.0",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.25645466",
+      "relation": "continues",
+      "resource_type": "publication-preprint"
+    }
+  ]
+}

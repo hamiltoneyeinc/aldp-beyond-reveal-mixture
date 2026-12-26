@@ -1,0 +1,6 @@
+(set-logic QF_NRA)
+(declare-fun l () Real) (declare-fun R () Real) (declare-fun wr () Real) (declare-fun wj () Real) (declare-fun d () Real)
+(assert (> R 1)) (assert (>= l R)) (assert (>= wr 0)) (assert (>= wj 0))
+(assert (>= d 0)) (assert (>= d (- wr (* R wj))))
+(assert (< (+ (* l wj) d) wr))
+(check-sat)
